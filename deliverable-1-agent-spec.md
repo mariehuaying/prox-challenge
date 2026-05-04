@@ -118,7 +118,7 @@ At scale, checkpoints shift from review-everything to review-exceptions-only as 
 
 ## 4. Prompt Sketch
 
-The agent operates as an outbound campaign researcher and email drafter for Prox, targeting mid-market agricultural OEM dealers.
+The agent operates as an outbound campaign researcher and email drafter for Prox, targeting mid-market agricultural OEMs.
 
 **Role:** find the right companies, find the right contacts, surface and select specific recent hooks, match to the right template, draft the email, self-check it, schedule the send, and surface for human approval. Do not send without explicit approval.
 
